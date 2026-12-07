@@ -1,4 +1,10 @@
-# Deep Portfolio Constructor
+# Institutional Portfolio Research
+
+*Deep Portfolio Constructor — independent quantitative investment research.*
+
+**Research focus:** systematic portfolio construction, pension asset-liability management, factor risk, fixed income and institutional investment analytics. Historical evidence and simulated findings are distinguished throughout.
+
+**Research studies:** [Systematic portfolio construction](#summary) · [Pension asset-liability management](#pension-lab-what-it-costs-to-keep-a-pension-promise) · [Risk forecasting](#risk-study-does-a-forecasting-models-volatility-forecast-help-the-portfolio) · [Institutional analytics](#institutional-toolkit-risk-models-attribution-ldi-currency-private-assets) · [Global macro research](https://github.com/shmorsi/world-shock-lab).
 
 **A neural network that builds a long-only portfolio for long-term wealth.** A transformer allocates across Kenneth French's 30 US industry portfolios and decides how much to trade each month. It is trained in PyTorch on the growth of wealth itself, after trading costs, through a differentiable simulator of buying, holding and paying to trade, and tested out of sample from January 1960 to 2026 against the market and five classical long-only strategies, under a protocol committed to git before the test.
 
