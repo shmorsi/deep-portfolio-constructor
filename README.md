@@ -10,19 +10,19 @@
 
 **Explore it:** [shmorsi.github.io/projects/deep-portfolio-constructor.html](https://shmorsi.github.io/projects/deep-portfolio-constructor.html). Slide the growth toy, pick a strategy and a start year, and scrub through the network's holdings since 1960.
 
-**One question, three studies: can AI help someone who invests for decades, and how would you know?**
+**Three featured studies in this repository**
 
 | | Study | What it asks | Where |
 |---|---|---|---|
-| 1 | **Wealth study** | Can a network trained on the growth of wealth build a better long-only portfolio than holding the market? | this README, from the top |
-| 2 | **[Pension Lab](#pension-lab-what-it-costs-to-keep-a-pension-promise)** | What does it cost to keep a pension promise funded, and does a learned policy cost less than a glide path? | this repository, `src/dpc/pension/` |
-| 3 | **[World Shock Lab](https://github.com/shmorsi/world-shock-lab)** | What does a central-bank or oil surprise do to the markets a long-term investor holds? | its own repository; [the lab](https://shmorsi.github.io/shock-lab/) |
+| 1 | **Systematic Portfolio Construction** | Can a network trained on the growth of wealth build a better long-only portfolio than holding the market? | this README, from the top |
+| 2 | **[Pension Asset-Liability Management](#pension-lab-what-it-costs-to-keep-a-pension-promise)** | What does it cost to keep a pension promise funded, and does a learned policy cost less than a glide path? | this repository, `src/dpc/pension/` |
+| 3 | **[Institutional Portfolio Analytics](#institutional-toolkit-risk-models-attribution-ldi-currency-private-assets)** | How can factor risk, rates, derivatives, liquidity and private-market allocation tools inform institutional portfolio decisions? | this repository; [case study](https://shmorsi.github.io/projects/toolkit.html) |
 
-The three share one method: fix the test before running it, score on data the model never saw, and publish the answer when it is no.
+The portfolio and pension experiments use tests fixed in advance, held-out evaluation and transparent negative findings. The institutional toolkit is a separately documented analytical implementation, not a pre-registered strategy. [Global Macro & Cross-Asset Research](https://github.com/shmorsi/world-shock-lab) is a separate companion repository, not a fourth study within this repository.
 
 Around the studies sits the machinery an institution runs every day, built as tested tools and applied to public data: an [institutional toolkit](#institutional-toolkit-risk-models-attribution-ldi-currency-private-assets) (factor risk model, Black-Litterman, a tracking-error budget, Brinson attribution in SQL, VaR backtests, LDI liquidity stress, currency hedging, private-markets pacing), [the anomaly zoo](#the-anomaly-zoo-what-survives-what-decays-what-combines), a [derivatives and rates library](#derivatives-and-rates), and [spreadsheet models](#spreadsheet-models-pension-funding-and-an-lbo-with-private-credit) checked cell by cell against Python.
 
-A fourth test joins this project to the forecasting one: the **[risk study](#risk-study-does-a-forecasting-models-volatility-forecast-help-the-portfolio)** asks whether a time-series foundation model's volatility forecasts beat the standard methods and lower a long-only portfolio's risk.
+A related test joins this project to the forecasting one: the **[risk study](#risk-study-does-a-forecasting-models-volatility-forecast-help-the-portfolio)** asks whether a time-series foundation model's volatility forecasts beat the standard methods and lower a long-only portfolio's risk.
 
 ```mermaid
 flowchart LR
